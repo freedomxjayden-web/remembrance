@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-HK" data-type="memorial">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深切悼念梁傑財</title>
+<meta name="description" content="為梁傑財點一盞燭，寄託思念。">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="深切悼念梁傑財">
+<meta property="og:description" content="願你安息。那些一起走過的日子，我們會好好記住。">
+<meta property="og:image" content="https://freedomxjayden-web.github.io/remembrance/lake.jpg">
+<meta name="page-type" content="memorial"><meta name="site-kind" content="other">
+<link rel="icon" href="lotus.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#243c40;background:#f8f5ed;font:18px/1.9 'Songti TC','Noto Serif CJK TC','PMingLiU',serif}
+main{position:relative;min-height:max(660px,100svh);background:url(lake.jpg) center/100% 100% no-repeat;text-align:center;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;padding:clamp(18px,4vh,44px) 5%;position:absolute;width:100%}
+header span,button{display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+header span{font-weight:bold}
+button{font:inherit;font-size:16px;cursor:pointer;min-height:46px;border:0;background:none;color:inherit;padding:0;justify-content:center;transition:.25s}
+button:hover{transform:translateY(-2px);color:#815828}
+button:active{transform:translateY(1px)}
+svg{width:21px;height:23px;stroke:currentColor;stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+article{position:absolute;top:38%;transform:translateY(-50%);width:100%;animation:enter 1.4s ease-out}
+@keyframes enter{from{opacity:0;translate:0 10px}}
+small{display:flex;align-items:center;justify-content:center;gap:20px;color:#846338;font-size:17px;letter-spacing:.45em;padding-left:.45em}
+small:before,small:after{content:'';height:1px;background:#bbab8d;width:48px}
+h1{font-weight:500;font-size:clamp(62px,min(8vw,12vh),124px);line-height:1.25;letter-spacing:.24em;margin:.26em 0 .29em .24em}
+p{margin:0;letter-spacing:.11em;line-height:2.1}
+.primary{margin:clamp(24px,4vh,48px) auto 0;background:#28474a;color:#fffaf0;border-radius:40px;padding:4px 30px;min-height:54px}
+.primary:hover{background:#395d60;color:white}
+#light[aria-pressed=true]{background:#815c35}
+#boat{position:absolute;left:50%;bottom:10%;transform:translateX(-50%);width:clamp(110px,16vh,180px);height:auto;overflow:visible;stroke:none;transition:opacity 1s;opacity:0}
+.lit #boat{opacity:1}
+dialog{border:0;background:#fcfaf4;color:inherit;width:min(90%,480px);padding:32px;border-radius:10px}
+dialog::backdrop{background:#192e3266;backdrop-filter:blur(5px)}
+h2{margin:0;font-weight:500;letter-spacing:.12em}
+textarea{margin:20px 0 4px;background:transparent;color:inherit;font:inherit;resize:vertical;width:100%;padding:10px;border:1px solid #abb5ac;min-height:150px}
+dialog p{font-size:14px;letter-spacing:.03em}
+footer{display:flex;justify-content:space-between;margin-top:24px}
+footer .primary{margin:0;min-height:46px}
+#status{font-size:15px;letter-spacing:.1em;position:absolute;width:100%;bottom:3%;color:#193538}
+@media(max-aspect-ratio:1/1){
+main{background-size:100% 90%;background-position:bottom;background-color:#f9f6ee}
+header span,button{font-size:15px;gap:7px}
+header img{width:32px}
+p{font-size:clamp(14px,4vw,18px);letter-spacing:.04em}
+h1{font-size:clamp(54px,16vw,84px);margin-block:.5em}
+article{top:39%}
+small{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<main>
+<header><span><img src="lotus.svg" width="42" alt="">永遠懷念</span>
+<button id="write"><svg viewBox="0 0 24 24"><path d="M3 6h18v13H3zM3 6l9 7 9-7"/></svg>寫一封信</button></header>
+<article data-enter>
+<small>深切悼念</small>
+<h1>梁傑財</h1>
+<p>那些一起走過的日子，<br>我們會好好記住。願你安息。</p>
+<button class="primary" id="light" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 1c1 3 4 4 3 7a3.2 3.2 0 0 1-6-1c0-2 2-3 3-6ZM8 21V12h8v9M5 21h14"/></svg><span>為你點燭</span></button>
+</article>
+<svg id="boat" viewBox="0 0 140 120" aria-hidden="true">
+<defs><radialGradient id="glow"><stop stop-color="#fff9cc"/><stop offset="1" stop-color="#ffc357" stop-opacity="0"/></radialGradient></defs>
+<circle cx="70" cy="57" r="88" fill="url(#glow)"/>
+<ellipse cx="70" cy="106" rx="59" ry="3" fill="#506e7155"/>
+<path fill="#bd7d30" d="M70 16Q74 29 79 36A10 12 0 1 1 61 36Z"/>
+<ellipse cx="70" cy="41" rx="6" ry="10" fill="#fffbd5"/>
+<rect x="54" y="54" width="32" height="43" fill="#fffbe2"/>
+<path fill="#dbc299" d="M70 104Q23 107 6 72Q45 72 70 104M70 104Q117 107 134 72Q95 72 70 104"/>
+<path fill="#fff6d9" d="M70 104Q31 93 32 59Q63 70 70 104Q77 70 108 59Q109 93 70 104"/>
+<path fill="#f6d99e" d="M70 104Q46 85 70 65Q94 85 70 104"/>
+</svg>
+<div id="status" role="status"></div>
+</main>
+<dialog aria-labelledby="title">
+<h2 id="title">寫給梁傑財的信</h2>
+<textarea aria-label="信件內容" placeholder="有些說話，想跟你說……"></textarea>
+<p>信件只會留在這個瀏覽器，不會上載。清空內容再儲存即可刪除。</p>
+<p role="alert"></p>
+<footer><button id="closeLetter">取消</button><button class="primary" id="save">儲存信件</button></footer>
+</dialog>
+<script>
+const get=s=>document.querySelector(s)
+const light=get('#light'),dialog=get('dialog'),letter=get('textarea'),statusLine=get('#status')
+light.onclick=()=>{
+ const lit=get('main').classList.toggle('lit')
+ light.setAttribute('aria-pressed',lit)
+ get('#light span').textContent=lit?'熄滅燭光':'為你點燭'
+ statusLine.textContent=lit?'一點燭光，寄託思念。':''
+}
+const key='remembrance.letter.v1'
+get('#write').onclick=()=>{
+ get('[role=alert]').textContent=''
+ try{letter.value=localStorage.getItem(key)||''}catch{get('[role=alert]').textContent='瀏覽器未能讀取本機信件。'}
+ dialog.showModal()
+}
+get('#closeLetter').onclick=()=>dialog.close()
+get('#save').onclick=()=>{
+ try{
+ if(letter.value.trim())localStorage.setItem(key,letter.value)
+ else localStorage.removeItem(key)
+ statusLine.textContent=letter.value.trim()?'信件已儲存在這個瀏覽器。':'信件已清除。'
+ dialog.close()
+ }catch{get('[role=alert]').textContent='未能儲存，請先複製信件內容。'}
+}
+</script>
+</html>
